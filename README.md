@@ -2,7 +2,7 @@
 
 **Co-founder and CEO of** [**Digital Meld**](https://www.digitalmeld.io/), host of the [Start Small, Think Big](https://www.youtube.com/playlist?list=PLw2ImU79nlNNgAbYOkdMpSPaqYgK2CDLR) podcast, and builder of AI systems that survive contact with real work. If you want to talk shop about agents, automation, PRDs, SOPs, and shipping useful things, [Join my Community](https://go.sstb.ai/home).
 
-Visit [bradgroux.com](https://bradgroux.com/) to book me for a keynote, workshop, or panel, and see upcoming and past appearances on [Talks & Events](https://bradgroux.com/presentations).
+Visit [bradgroux.com](https://bradgroux.com/) to book me for a keynote, workshop, or panel, and see upcoming and past appearances on [Talks & Events](https://bradgroux.com/presentations). Organizers can find my one-sheet and headshot in [Meeting Planner Resources](https://bradgroux.com/meeting-planners).
 
 <p align="center">
   <img src="./contribution-grid.svg" alt="Brad's numbered purple contribution calendar" width="100%" />
