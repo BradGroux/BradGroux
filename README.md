@@ -13,7 +13,7 @@ Visit [bradgroux.com](https://bradgroux.com/) to learn more about my work. To in
   <br clear="both" />
 </p>
 
-**Research:** [Six days of GPT-6 Astra: usage and corrective steering](https://www.digitalmeld.io/work/six-days-gpt-6-astra-usage-corrective-steering/). I reviewed where I had to repeat instructions or correct a handoff while using a coding agent. It's a record of my own use, not a model benchmark.
+**Research:** [Six days of GPT-6 Astra: usage and corrective steering](https://www.digitalmeld.io/work/six-days-gpt-6-astra-usage-corrective-steering/). I reviewed where I had to repeat instructions or correct a handoff while using a coding agent. It's a record of my own use, not a model benchmark. I’ve also published [notes on Codex managed agent patterns](./docs/codex-managed-agent-patterns/codex-managed-agent-patterns.md).
 
 ## What I'm Working On
 
