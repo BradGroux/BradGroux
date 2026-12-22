@@ -31,7 +31,7 @@ Visit [bradgroux.com](https://bradgroux.com/) to learn more about my work. To in
 - 🎞️ **[PresentationMeld](https://github.com/BradGroux/PresentationMeld):** Borderless macOS presenter for HTML slide decks built by AI agents, with a separate presenter window for transcripts and a playlist for switching decks.
 - 🚀 **[sstb.ai](https://sstb.ai/):** Public home for the Start Small, Think Big operator community, events, AI Operator Lab, training, and advisory.
 - 🎙️ **[Start Small, Think Big](https://www.youtube.com/playlist?list=PLw2ImU79nlNNgAbYOkdMpSPaqYgK2CDLR):** Conversations with builders and operators about the messy middle of turning ideas into useful systems.
-- 🔲 **[Veritas Kanban](https://github.com/BradGroux/veritas-kanban):** Local-first task management and orchestration for people working with AI agents, with a visual board plus optional CLI, MCP, workflows, and governance. Download the [signed macOS app for Apple silicon](https://github.com/BradGroux/veritas-kanban/releases/latest), or use the [setup guide](https://github.com/BradGroux/veritas-kanban/blob/main/docs/SETUP-PATHS.md) to start with just the board and add integrations later.
+- 🔲 **[Veritas Kanban](https://github.com/BradGroux/veritas-kanban):** Local-first task management and orchestration for people working with AI agents, with a visual board plus optional CLI, MCP, workflows, and governance. Download the [signed macOS app for Apple silicon](https://github.com/BradGroux/veritas-kanban/releases/latest), or use the [v6.4 setup guide](https://github.com/BradGroux/veritas-kanban/blob/v6.4.0/docs/SETUP-PATHS.md) to start with just the board and add integrations later.
 
 ## Background
 
